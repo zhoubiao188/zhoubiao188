@@ -12,22 +12,9 @@
 
 ---
 
-**功法** —— 几个拿得出数字的：
+**重构项目** 
 
-- **[agent-injection-guard](https://github.com/zhoubiao188/agent-injection-guard)** — 间接提示注入防御：**8/8 攻击拦截**，0 误报
-- **[agent-eval-gate](https://github.com/zhoubiao188/agent-eval-gate)** — Agent 回归发布门禁：**98 tests**
-- **[agentlens](https://github.com/zhoubiao188/agentlens)** — 指出"第几步开始错"：**187 tests**
-- **[surejson](https://github.com/zhoubiao188/surejson)** — "差不多是 JSON" → 能过 schema：**268 tests**
-- **[llm-semantic-router](https://github.com/zhoubiao188/llm-semantic-router)** — 语义缓存 + 分级路由：**成本 −92.7%**
-
-**云游** —— 火山引擎实战，Java 全链路：
-
-- **[volc-apigw-shield](https://github.com/zhoubiao188/volc-apigw-shield)**：25 → **7,208 QPS**
-- **[volc-live-firstframe](https://github.com/zhoubiao188/volc-live-firstframe)**：首帧 18.5s → **0.35s**
-- **[volc-kafka-order-peak](https://github.com/zhoubiao188/volc-kafka-order-peak)**：252 → **8,810 QPS**
-
-**佩剑** —— Spring Boot 3.5 · Spring Cloud Gateway · Vue 3 / React 19 · Python 零依赖内核。
-
+- **[wolaitou-wealth](https://github.com/zhoubiao188/wolaitou-wealth)** — 新版Spring组件：**接入支付**，增强项目稳定性
 ---
 
 <div align="center"><sub>人生如棋，落子无悔。</sub></div>
